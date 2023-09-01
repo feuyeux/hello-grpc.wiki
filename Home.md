@@ -1,1 +1,3 @@
-Welcome to the hello-grpc wiki!
+# Hello gRPC
+
+## [Generate Code](Generate-Code)
